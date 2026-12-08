@@ -1,0 +1,9 @@
+BORTEH_001 DESKTOP 4.3.0
+
+This release improves accounting consistency and desktop layout. Finance reporting now deducts customer refunds from cash flow and reverses cost of goods sold for returned items that are put back into stock. Invoices include A4 print styling. Account/avatar layout and image frames are standardised.
+
+Modules: Inventory, POS, sales history, customer orders, deliveries, rider location check-ins, customers, invoices, quotations, customer credit, returns/refunds, expenses, suppliers, purchase orders, supplier payments, profit/cash flow, reports, user access, profile, settings and backups.
+
+Limitations: management accounts are not a certified double-entry ledger; tax, bank reconciliation, depreciation and accrual adjustments are not included. Rider location is based on the latest received check-in unless a separate hosted mobile synchronisation service is deployed.
+
+Run RUN_BORTEH.bat on Windows for source execution. Run BUILD_WINDOWS_EXE.bat on Windows to build the executable distribution.

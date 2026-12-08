@@ -1,0 +1,11 @@
+TECHNICAL CHANGE NOTE — BORTEH_001 DESKTOP 4.3.0
+
+The implementation is a local-first Windows desktop application built with Python, pywebview, HTML/CSS/JavaScript and SQLite. This approach was selected to meet the requested desktop-window workflow rather than a browser-hosted website. Business data remains on the local computer.
+
+The supplied project proposal should be updated to reflect the implemented technology choices before final COMP 318 submission. If the approved proposal or lecturer specifically requires a different language/database, request approval for this change and document the reason.
+
+Accounting scope: the application provides sales invoices/receipts, quotations, customer receivables, returns/refunds, supplier payment records, expenses and management profit/cash-flow summaries. It is not a certified double-entry accounting platform and does not include statutory tax filing, a full chart of accounts, bank reconciliation, depreciation or accrual journals.
+
+Rider tracking scope: the desktop system can record GPS check-ins and map the latest received coordinates. Continuous remote tracking from rider phones requires a secure mobile companion and hosted synchronisation service; those are outside this local desktop release.
+
+Windows packaging: the development container is Linux. The included BUILD_WINDOWS_EXE.bat must be run on Windows 10/11 to create the native Windows executable distribution. The resulting EXE must be tested on the target PC before operational use.

@@ -1,0 +1,24 @@
+TECHNICAL CHANGE NOTE — BORTEH_001 DESKTOP BUSINESS SUITE 2.0
+
+The System Proposal initially recommended a responsive PHP/MySQL web application as a feasible approach. The implementation direction has now been adapted to a local-first Windows desktop application following the requested desktop experience and the architecture used in the group's earlier desktop projects.
+
+Implemented stack:
+- Python 3.11+ for application startup and backend services
+- pywebview for a native desktop application window
+- Local HTML, CSS and JavaScript for the interface (embedded inside the desktop window; it does not open the system browser)
+- SQLite for local data persistence
+- Local product image assets extracted from the supplied Borteh price list
+
+Reason for the change:
+- The requested application should run in its own PC desktop window.
+- A local SQLite database avoids requiring the business to set up a separate database server for a single-PC prototype.
+- The Python/pywebview structure is consistent with the approach used by the group's earlier desktop prototypes.
+
+Impact and limitation:
+- This implementation is local-first and designed for one Windows PC.
+- Users with separate devices cannot synchronise data or update deliveries remotely in this build.
+- If the final approved requirements require riders to update orders from their phones or multiple PCs to share records, a hosted API/database or another synchronisation layer will be required.
+
+This is a technical deviation from the recommended stack in the System Proposal. It must be disclosed to the lecturer and approval should be requested before final submission. Do not represent it as already approved.
+
+Version 3.1.0 improvements: owner-controlled staff account creation remains enforced; users can update their own profile and avatar; Owner/Manager can upload product images; persisted light/dark themes; rider location check-ins and owner/manager last-reported location view. Real-time remote GPS from rider phones is not included and needs a secure HTTPS companion service and hosted shared API.

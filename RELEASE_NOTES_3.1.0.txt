@@ -1,0 +1,7 @@
+Borteh_001 Desktop 3.1.0
+
+Added: My Profile, own password change, user profile image uploads, product image uploads, persistent Light/Dark theme, rider GPS location check-ins, Owner/Manager rider location table and map links.
+Updated: Replaced sepia/brown surface palette with dark ink-indigo, violet and teal; added light theme; strengthened profile and photo handling.
+Migration: Adds users.avatar and rider_locations table in SQLite without deleting existing records.
+Limit: Location check-ins are not continuous remote phone GPS tracking; secure hosted mobile companion required for live off-device tracking.
+Verification: 30 automated tests passed; JavaScript syntax and Python compilation passed. Windows GUI runtime/build still requires verification on Windows.

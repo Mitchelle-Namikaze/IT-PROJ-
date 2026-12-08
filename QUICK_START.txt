@@ -1,0 +1,35 @@
+BORTEH_001 DESKTOP BUSINESS SUITE 4.3.0 — QUICK START
+
+RUN THE DESKTOP APP
+1. Extract the entire ZIP package to a normal folder on your Windows PC.
+2. Make sure Python 3.11+ and Microsoft Edge WebView2 Runtime are installed.
+3. Double-click RUN_BORTEH.bat.
+4. First launch: create the Owner account. This first account is the administrator.
+5. After setup, staff cannot register themselves. The Owner creates staff accounts in User Access.
+
+BUILD THE WINDOWS EXECUTABLE
+1. On Windows, double-click BUILD_WINDOWS_EXE.bat.
+2. When it completes, the app is at dist\Borteh_001\Borteh_001.exe.
+3. Distribute the entire dist\Borteh_001 folder, not only the EXE.
+
+MAIN AREAS
+Operations: Overview, Inventory, POS, Sales, Orders, Deliveries, Rider locations.
+Finance: Invoices, Quotations, Customer credit, Returns/refunds, Expenses, Suppliers, Purchase Orders, Supplier Payments, Profit & Cash Flow, Reports.
+Administration: My Profile, User Access, Settings & Backup.
+
+THEMES AND IMAGES
+Use the top-bar theme button to switch between Light and Dark themes. Product and profile images are kept in the local app-data folder. Product cards use square contain-fit image frames; profile photos use a square/circular crop.
+
+ACCOUNTING NOTE
+Finance reports are management summaries, not certified double-entry accounts. Tax, depreciation, bank reconciliation and accrual journals are not included. Verify accounting results before using them for formal filing.
+
+RIDER LOCATION NOTE
+The local desktop app can map the latest rider check-in. Continuous remote GPS from riders' phones needs a hosted sync service and rider mobile companion; it is not included in this local desktop package.
+
+BACKUP
+Use Settings & Backup regularly. Keep a second copy of backups on a separate drive or secure storage.
+
+TESTS
+From this project folder run:
+python -m unittest discover -s tests -v
+The 4.3.0 source suite currently contains 39 passing automated tests.

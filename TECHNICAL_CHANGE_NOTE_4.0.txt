@@ -1,0 +1,8 @@
+BORTEH_001 DESKTOP 4.0.0 — RELEASE NOTES
+
+Visual redesign: champagne/porcelain, blush rose, berry/plum and teal; glassmorphism retained in both themes.
+Added a visible top-bar Sign out action. Product thumbnails and upload previews now use fixed square frames with contain-fit for product imagery.
+Added Suppliers and Purchase Orders. Draft purchase orders do not change stock. Receiving a purchase order adds quantities to stock and records stock movements. Supplier outstanding balances are calculated from purchase totals less recorded initial payments.
+Added Google Maps JavaScript API integration point. Configure a restricted API key in Settings. Rider markers show latest submitted coordinates. This local desktop build does NOT provide continuous remote GPS; that requires a hosted sync service and rider mobile companion.
+
+The system is inspired by common accounting/ERP workflows; it is not Zoho Books and does not claim full double-entry accounting, tax compliance, bank feeds or payment gateway integration.

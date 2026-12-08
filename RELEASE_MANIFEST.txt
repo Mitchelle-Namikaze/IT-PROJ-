@@ -1,0 +1,23 @@
+BORTEH_001 DESKTOP 4.3.0 RELEASE MANIFEST
+
+Architecture: Python 3 + pywebview + SQLite + HTML/CSS/JavaScript
+Release contents: source code, frontend assets, logo and product imagery, imported catalogue data, documentation, automated tests, Windows run and build scripts.
+
+Verification completed:
+- Python compilation: PASS
+- JavaScript syntax check (Node): PASS
+- Unit/integration/frontend contract suite: 39 PASS
+- Sale return and refund financial behaviour test: PASS
+- Quotation conversion and stock deduction test: PASS
+- Supplier payment ledger settlement test: PASS
+- ZIP integrity: verified at packaging time
+
+Windows executable status:
+- Not built in this Linux environment.
+- Run BUILD_WINDOWS_EXE.bat on Windows 10/11 to produce dist\Borteh_001\Borteh_001.exe.
+- Test the generated executable on a Windows PC before operational use.
+
+Known limitations:
+- Profit and cash-flow pages are management summaries, not certified double-entry accounting statements.
+- Google Maps needs a configured Google Cloud API key for map display.
+- Continuous remote rider GPS requires a separate hosted synchronisation service and mobile companion. Local rider check-ins are not continuously live tracking.

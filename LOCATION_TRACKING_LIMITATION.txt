@@ -1,0 +1,18 @@
+RIDER LOCATION — CURRENT CAPABILITY AND NEXT STEP
+
+Current desktop capability:
+- A Delivery Rider can explicitly share the current location of the device running the desktop app, if geolocation is available and permission is granted.
+- Owner/Manager can see the most recently shared coordinates, timestamp, accuracy and rider note.
+- The view refreshes periodically and includes a map-service link.
+
+This is not continuous live phone tracking. The desktop app is local-first and stores data in one computer's SQLite database. A rider using a separate phone or another computer cannot send updates to the owner's desktop database automatically.
+
+To deliver genuine remote real-time tracking, the project needs:
+1. A secure HTTPS mobile rider companion (PWA or mobile app) with explicit GPS permission and background/foreground policy.
+2. A hosted authenticated API and database reachable by both owner and rider devices.
+3. Per-rider signed credentials or expiring device tokens.
+4. Location update intervals, rate limits, retention and privacy controls.
+5. An owner map that subscribes to updates and shows freshness/accuracy, plus an obvious tracking pause/stop control for riders.
+6. Business/owner consent and rider notice before location collection.
+
+Do not use the current check-in page as evidence of continuous GPS tracking.

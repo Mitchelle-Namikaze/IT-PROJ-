@@ -1,0 +1,9 @@
+PRICE LIST IMPORT NOTES
+
+- 114 wholesale catalogue rows were imported from the uploaded Publisher price list.
+- The names and wholesale prices follow the source rows.
+- Product images were extracted from the supplied price list and included in assets/products.
+- The source price list did not include physical stock quantities. Imported stock quantities are therefore 0 and require a physical count.
+- Nine generic retail references are recorded separately because the source does not say which perfume each applies to.
+- The source file does not state a currency; currency must be confirmed by Borteh and configured in Settings.
+- Jewellery and slippers are supported as categories but should be entered using confirmed names, prices and images from the business.
